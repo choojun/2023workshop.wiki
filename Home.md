@@ -21,11 +21,10 @@ This workshop is ideal for professionals in various domains, ranging from engine
 * Real-world case studies and hands-on sessions on machine learning models
 
 ## Facilitators of Workshop
-1. Institute for Intelligent Systems Research and Innovation (IISRI), Deakin
+1. Institute for Intelligent Systems Research and Innovation (IISRI), Deakin Australia
 2. University of Wollongong (UOW) Malaysia KDU
-3. - 
-4. Universiti Perlis Malaysia (UniMAP)
-
+3. Universiti Perlis Malaysia (UniMAP)
+4. 
 
 ## Workshop Agenda
 
