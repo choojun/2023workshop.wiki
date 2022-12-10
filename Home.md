@@ -2,7 +2,7 @@ Welcome to the workshop of
 # Machine Learning for Engineering Data Intelligence
 
 ### Date: 26-27 January 2023
-### &emsp;Venue: CREST, Sains@USM, Bukit Jambul, Penang, Malaysia 
+### &emsp;![](https://github.com/choojun/2023workshop/raw/master/webimages/pointer.png)&nbsp; Venue: CREST, Sains@USM, Bukit Jambul, Penang, Malaysia 
 ![logo-crest](https://user-images.githubusercontent.com/6356054/180654656-1f939115-9ab8-4d69-acbe-696760dfa620.png) ![logo-sains](https://user-images.githubusercontent.com/6356054/180654503-0bff22b7-7179-4a1d-9d04-048626f13c93.jpg)
 
 In today's digital era, the increasing number of digital infrastructures coupled with the relatively low cost of storage devices has resulted in a huge amount of data in various forms (numeric, text, signals, images, etc.) being collected on a daily basis. Nevertheless, acquiring and accumulating data is of less value unless effective and efficient methods/tools are used to process and interpret the collected data.  Machine learning methodologies, which include neural, fuzzy, and evolutionary computing models, offer the capability of extracting useful information and knowledge from databases to solve complex problems and assist in making informed decisions in practical environments.
