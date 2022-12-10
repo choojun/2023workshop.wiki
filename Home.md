@@ -21,9 +21,10 @@ This workshop is ideal for professionals in various domains, ranging from engine
 * Real-world case studies and hands-on sessions on machine learning models
 
 ## Facilitators of Workshop
-1. Professor Lim Chee Peng - [Institute for Intelligent Systems Research and Innovation](https://www.deakin.edu.au/iisri), Deakin Australia
+1. Professor Lim Chee Peng - [Institute for Intelligent Systems Research and Innovation (IISRI)](https://www.deakin.edu.au/iisri), Deakin Australia
 2. Dr Ooi Woi Seng - [University of Wollongong (UOW) Malaysia KDU](https://www.uowmkdu.edu.my/)
 3. Dr Tiang Tow Leong - [Universiti Malaysia Perlis (UniMAP)](https://www.unimap.edu.my)
+4. Dr Tan Choo Jun
 
 ## Workshop Agenda
 
