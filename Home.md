@@ -33,10 +33,10 @@ This workshop is ideal for professionals in various domains, ranging from engine
 |-------|---|-------|---|
 | 09:00 | - | 09:30 | **Machine Learning Concepts**  |
 | 09:30 | - | 10:30 | **Big Data Analytics** |
-| 10:30 | - | 11:00 | Break |
-| 11:00 | - | 12:00 | **Statistical & Data Exploration**  |
-| 12:00 | - | 13:15 | Lunch |
-| 13:15 | - | 14:15 | **Hands-on 1**: Data Exploration  |
+| 10:30 | - | 10:45 | Break |
+| 10:45 | - | 12:00 | **Statistical & Data Exploration**  |
+| 12:00 | - | 13:00 | Lunch |
+| 13:00 | - | 14:15 | **Hands-on 1**: Data Exploration  |
 | 14:15 | - | 15:15 | **Neural Computing**  |
 | 15:15 | - | 15:45 | Break  |
 | 15:45 | - | 16:45 | **Hands-on 2**: Neural Computing  |
@@ -48,13 +48,13 @@ This workshop is ideal for professionals in various domains, ranging from engine
 |-------|---|-------|---|
 | 09:00 | - | 09:30 | **Intelligent Decision Analytics Concepts**  |
 | 09:30 | - | 10:30 | **Statistical and Machine Learning models for Decision Analytics**  |
-| 10:30 | - | 11:00 | Break  |
-| 11:00 | - | 12:00 | **Evolutionary Computing**  |
-| 12:00 | - | 13:15 | Lunch  |
-| 13:15 | - | 14:15 | **Hands-on 3**: Evolutionary Computing  |
+| 10:30 | - | 10:45 | Break  |
+| 10:45 | - | 12:00 | **Evolutionary Computing**  |
+| 12:00 | - | 13:00 | Lunch/Friday Prayer |
+| 13:00 | - | 14:15 | **Hands-on 3**: Evolutionary Computing  |
 | 14:15 | - | 15:15 | **Fuzzy Computing**  |
-| 15:15 | - | 15:45 | Break  |
-| 15:45 | - | 16:45 | **Hands-on 4**: Fuzzy Computing  |
+| 15:15 | - | 15:30 | Break  |
+| 15:30 | - | 16:45 | **Hands-on 4**: Fuzzy Computing  |
 | 16:45 | - | 17:00 | Highlights and Takeaways  |
 
 
