@@ -63,8 +63,8 @@ This workshop is ideal for professionals in various domains, ranging from engine
 |---------------|--------------------|---------------|--------------------| ---------------- |
 | 0 - Setup (before attending the workshop) | 0.1 | 0.2 | 0.3 | 0.4 |
 | 1 - Data Exploration | **Self-pace learning**: More examples (see sections Model Selection and Evaluation, Inspection, Visualizations, and Dataset Transformations) at URL https://scikit-learn.org/stable/user_guide.html | | 1.1, 1.2, 1.3 | |
-| 2 - Neural Computing | 2.4, 2.5 <br> **Self-pace learning**: More examples (see sections Supervised and Unsupervised Learning) at URL https://scikit-learn.org/stable/user_guide.html | 2.1, 2.2, 2.3, 2.6 | 2.7 | |
-| 3 - Fuzzy Computing | 3.3, 3.4 <br> **Self-pace learning**: More example at URLs https://pythonhosted.org/scikit-fuzzy/auto_examples/index.html and https://github.com/seatgeek/thefuzz | | | 3.1, 3.2|
+| 2 - Neural Computing | 2.4, 2.5 <br><br> **Self-pace learning**: More examples (see sections Supervised and Unsupervised Learning) at URL https://scikit-learn.org/stable/user_guide.html | 2.1, 2.2, 2.3, 2.6 | 2.7 | |
+| 3 - Fuzzy Computing | 3.3, 3.4 <br><br> **Self-pace learning**: More example at URLs https://pythonhosted.org/scikit-fuzzy/auto_examples/index.html and https://github.com/seatgeek/thefuzz | | | 3.1, 3.2|
 | 4 - Evolutionary Computing | **Self-pace learning**: More examples, see PyGAD (https://pygad.readthedocs.io), pyeasyga (https://github.com/remiomosowon/pyeasyga), genetic (https://github.com/skoblov-lab/genetic) and pygalib (https://github.com/lfzark/pygalib) | | 4.1, 4.2 | |
 
 
