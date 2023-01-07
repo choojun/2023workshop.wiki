@@ -68,7 +68,6 @@ This workshop is ideal for professionals in various domains, ranging from engine
 | 4 - Evolutionary Computing | More examples , see PyGAD (https://pygad.readthedocs.io), pyeasyga (https://github.com/remiomosowon/pyeasyga), genetic (https://github.com/skoblov-lab/genetic) and pygalib (https://github.com/lfzark/pygalib) | | 4.1, 4.2 | |
 
 
-Slides of Workshop
 
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
