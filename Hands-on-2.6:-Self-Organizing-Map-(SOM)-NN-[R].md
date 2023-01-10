@@ -10,7 +10,7 @@ Upon the hands-on completion, participant will be able
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
 
 ### Requirement: Software and reading
-1. VS Code with extension REditorSupport, see setup details at the section [Setup R](https://github.com/choojun/2023workshop/wiki/0.2:-Setup_R)
+1. VS Code with extension REditorSupport, see setup details at the section [Setup R](https://github.com/choojun/2023workshop/wiki/0.2:-Setup-R)
 2. Read through references as follows.
    * Wikipedia at URL https://en.wikipedia.org/wiki/Self-organizing_map
    * Matlab documentation at URL https://www.mathworks.com/help/nnet/ug/cluster-with-self-organizing-map-neural-network.html
