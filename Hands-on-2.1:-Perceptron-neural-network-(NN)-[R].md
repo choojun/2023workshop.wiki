@@ -14,7 +14,11 @@ Upon the hands-on completion, participant will be able
 2. Read through references as follows.
    * Wikipedia at URL https://en.wikipedia.org/wiki/Perceptron
    * Matlab documentation at URL https://www.mathworks.com/help/nnet/ug/perceptron-neural-networks.html
-   * Coursera clip at URL https://www.coursera.org/learn/neural-networks/lecture/pgU1w/perceptrons-the-first-generation-of-neural-networks-8-min
+   * Coursera clip at URL https://www.coursera.org/lecture/introduction-to-deep-learning-boulder/perceptron-training-JrPbM
+   * YouTube clip st URL https://www.youtube.com/watch?v=YRMvQuutgS8
+   * YouTube clip st URL https://www.youtube.com/watch?v=0T57_yjjB58
+   * YouTube clip st URL https://www.youtube.com/watch?v=d6nFTN081S8
+   * YouTube clip st URL https://www.youtube.com/watch?v=mI6jTc-8sUY
 
 ### Step 1: Open file and understand code - with sample data
 1. Find the file perceptron_nn.r in the directory nc_with_r.
