@@ -216,7 +216,7 @@ ans =
 ![](https://github.com/choojun/2023workshop/raw/master/de_with_octave_sample_output/figure8.png)
 ![](https://github.com/choojun/2023workshop/raw/master/de_with_octave_sample_output/figure9.png)
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/0.4:-Setup-Java-Eclipse-Weka-MOA)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
