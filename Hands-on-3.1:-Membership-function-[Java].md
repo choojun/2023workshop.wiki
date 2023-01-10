@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the formation of membership function.
 * to manipulate the Java application with the jFuzzyLogic library (available download from URL https://github.com/pcingola/jFuzzyLogic). Note that jFuzzyLogic library is implemented in Java, thus the package is platform independent. [ANTLR](http://www.r-5.org/files/books/computers/compilers/writing/Terence_Parr-The_Definitive_ANTLR_Reference-EN.pdf) is used to generate Java code for a lexer and parser based on the Fuzzy Control Language (FCL) grammar definition.
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.2:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.2:-Membership-function-%5BJava%5D)
 
 ### Requirement: Software and reading
 1. Familiar with issuing commands in the Command Prompt (Windows) or the Terminal (Mac/Linux/Unix)
@@ -99,6 +99,6 @@ java -jar jFuzzyLogic.jar product.fcl
 
 7. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.2:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.2:-Membership-function-%5BJava%5D)
