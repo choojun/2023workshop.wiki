@@ -163,7 +163,7 @@ java -jar jFuzzyLogic.jar robot.fcl
 
 ![](https://github.com/choojun/2018workshop_ml/blob/master/webimages/3_membership2.png)
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 
 
