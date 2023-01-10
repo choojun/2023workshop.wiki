@@ -119,7 +119,7 @@ def make_label_column_numeric(df, label_column, test):
 3. Examine the outputs of execution. (Please download the file [pdf](https://raw.githubusercontent.com/choojun/2023workshop/master/nc_with_python_sample_output/predictive_wealth_adultdata%20-%20Jupyter%20Notebook.pdf) to view it.)
 
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
