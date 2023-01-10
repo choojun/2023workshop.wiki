@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the way of adopting developed algorithm (open source) from Python library - **Tensorflow**, i.e. LSTM, in neural computing
 * to manipulate the LSTM network with Python programming for predictive maintenance predicting based on sensor data
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
@@ -180,6 +180,6 @@ print('Probability that machine will fail within 30 days: ',prob_failure(machine
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
