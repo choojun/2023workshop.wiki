@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on basic concept of LR
 * to manipulate the LR with Octave programming
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-1.1:-Statistic-and-Chart-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-1.1:-Statistic-and-Chart-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-1.3:-Euclidean-distance-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-1.3:-Euclidean-distance-%5BOctave%5D)
 
 ### Requirement: Software and reading
 1. Octave with its IDE, see setup details at the section [Setup Octave](https://github.com/choojun/2023workshop/wiki/0.3:-Setup-Octave)
@@ -232,6 +232,6 @@ p_CI =
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-1.1:-Statistic-and-Chart-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-1.1:-Statistic-and-Chart-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-1.3:-Euclidean-distance-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-1.3:-Euclidean-distance-%5BOctave%5D)
