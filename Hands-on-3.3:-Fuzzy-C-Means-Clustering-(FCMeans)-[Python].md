@@ -171,7 +171,7 @@ plt.show()
 3. Examine the outputs of execution. (Please download the file [pdf](https://github.com/choojun/2023workshop/raw/master/fc_with_python_sample_output/fuzzy_c_means_clustering%20-%20Jupyter%20Notebook.pdf) to view it.)
 
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop_ml)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.2:-Membership-function-%5BJava%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
