@@ -810,7 +810,7 @@ ONet 	 y
 
 </details>
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.1:-Perceptron-neural-network-(NN)-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
