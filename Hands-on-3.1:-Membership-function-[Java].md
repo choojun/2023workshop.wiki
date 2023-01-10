@@ -97,7 +97,7 @@ java -jar jFuzzyLogic.jar product.fcl
 
    ![](https://github.com/choojun/2023workshop/blob/master/webimages/3_eclipse_import5.png)  
 
-7. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+7. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.7:-Adaptive-resonance-theory-(ART)-NN-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
