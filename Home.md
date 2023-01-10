@@ -23,8 +23,8 @@ This workshop is ideal for professionals in various domains, ranging from engine
 ## Facilitators of Workshop
 1. Professor Lim Chee Peng - [Institute for Intelligent Systems Research and Innovation (IISRI)](https://www.deakin.edu.au/iisri), Deakin Australia
 2. Dr Ooi Woi Seng - [University of Wollongong (UOW) Malaysia KDU](https://www.uowmkdu.edu.my/)
-3. Dr Tiang Tow Leong - [Universiti Malaysia Perlis (UniMAP)](https://www.unimap.edu.my)
-4. Dr Tan Choo Jun - [Tunku Abdul Rahman University of Management and Technology (TARUMT)](https://www.tarc.edu.my/)
+3. Ts. Dr Tiang Tow Leong - [Universiti Malaysia Perlis (UniMAP)](https://www.unimap.edu.my)
+4. Ts. Dr Tan Choo Jun - [Tunku Abdul Rahman University of Management and Technology (TARUMT)](https://www.tarc.edu.my/)
 
 ## Workshop Agenda
 
@@ -36,10 +36,10 @@ This workshop is ideal for professionals in various domains, ranging from engine
 | 10:30 | - | 10:45 | Break |
 | 10:45 | - | 12:00 | **Statistical & Data Exploration**  |
 | 12:00 | - | 13:00 | Lunch |
-| 13:00 | - | 14:15 | **Hands-on 1**: Data Exploration  |
+| 13:00 | - | 14:15 | **Hands-on 1: Data Exploration**  |
 | 14:15 | - | 15:15 | **Neural Computing**  |
 | 15:15 | - | 15:45 | Break  |
-| 15:45 | - | 16:45 | **Hands-on 2**: Neural Computing  |
+| 15:45 | - | 16:45 | **Hands-on 2: Neural Computing**  |
 | 16:45 | - | 17:00 | Highlights and Takeaways  |
 
 
@@ -51,10 +51,10 @@ This workshop is ideal for professionals in various domains, ranging from engine
 | 10:30 | - | 10:45 | Break  |
 | 10:45 | - | 12:00 | **Evolutionary Computing**  |
 | 12:00 | - | 13:00 | Lunch/Friday Prayer |
-| 13:00 | - | 14:15 | **Hands-on 3**: Evolutionary Computing  |
+| 13:00 | - | 14:15 | **Hands-on 3: Evolutionary Computing**  |
 | 14:15 | - | 15:15 | **Fuzzy Computing**  |
 | 15:15 | - | 15:30 | Break  |
-| 15:30 | - | 16:45 | **Hands-on 4**: Fuzzy Computing  |
+| 15:30 | - | 16:45 | **Hands-on 4: Fuzzy Computing**  |
 | 16:45 | - | 17:00 | Highlights and Takeaways  |
 
 
