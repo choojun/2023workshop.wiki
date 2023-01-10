@@ -10,7 +10,7 @@ Upon the hands-on completion, participant will be able
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.5:-Long-Short-Term-Memory-(LSTM)-NN-%5BPython%5D)
 
 ### Requirement: Software and reading
-1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
+1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup-Python-Tensorflow)
 2. Read through references as follows.
    * LC on Wikipedia at URL https://en.wikipedia.org/wiki/Linear_classifier
    * LC on YouTube clip at URL https://www.youtube.com/watch?v=qcSEP17uKKY
