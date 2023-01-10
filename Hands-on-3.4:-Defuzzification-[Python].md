@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the way of adopting developed algorithm (open source) from Python library - **scikit-fuzzy** in fuzzy computing
 * to manipulate the defuzzification with Python programming on trapezoidal membership
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.3:-Fuzzy-C-Means-Clustering-(FCMeans)-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.3:-Fuzzy-C-Means-Clustering-(FCMeans)-%5BPython%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
@@ -84,6 +84,6 @@ plt.show()
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.3:-Fuzzy-C-Means-Clustering-(FCMeans)-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.3:-Fuzzy-C-Means-Clustering-(FCMeans)-%5BPython%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
