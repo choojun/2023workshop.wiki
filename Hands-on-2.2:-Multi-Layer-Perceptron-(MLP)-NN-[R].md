@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the concept of MLP network in neural computing
 * to manipulate a MLP network with the R programming
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.1:-Perceptron-neural-network-(NN)-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.1:-Perceptron-neural-network-(NN)-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension REditorSupport, see setup details at the section [Setup R](https://github.com/choojun/2023workshop/wiki/0.2:-Setup_R)
@@ -812,6 +812,6 @@ ONet 	 y
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.1:-Perceptron-neural-network-(NN)-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.1:-Perceptron-neural-network-(NN)-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
