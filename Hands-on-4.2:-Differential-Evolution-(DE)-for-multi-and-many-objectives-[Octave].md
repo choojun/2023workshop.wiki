@@ -5,7 +5,7 @@ Upon the hands-on completion, participant will be able
 * to understand on the concept of DE in evolutionary computing
 * to manipulate the DE with Octave programming
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
 
 ### Requirement: Software and reading
@@ -49,5 +49,5 @@ min(d), mean(d),max(d)
 3. Examine the outputs of execution. (Couple of minutes for execution needed.)
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
