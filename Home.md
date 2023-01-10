@@ -61,13 +61,15 @@ This workshop is ideal for professionals in various domains, ranging from engine
 ### Summary of Hands-on
 | Hands-on with | Python <br>programming <br> ![logo-python](https://user-images.githubusercontent.com/6356054/180654107-6786b310-de1d-4c0a-80fd-f9bf8b5c820b.png) | R programming <br> ![logo-r](https://user-images.githubusercontent.com/6356054/180654121-19b8ed39-c0d0-4c42-9e9d-501608438134.jpg) | Octave programming <br> ![logo-octave](https://user-images.githubusercontent.com/6356054/180654132-643951e0-7d34-4cad-ae8e-758b01d087a5.jpg) | Java programming <br> ![logo-java](https://user-images.githubusercontent.com/6356054/180654145-7bd163ff-3138-43eb-86c1-bda3c391b74a.png) |
 |---------------|--------------------|---------------|--------------------| ---------------- |
-| 0 - Setup (before attending the workshop) | 0.1 <center>Centered text</center> | 0.2 | 0.3 | 0.4 |
+| 0 - Setup (before attending the workshop) | 0.1 | 0.2 | 0.3 | 0.4 |
 | 1 - Data Exploration | **Self-pace learning**: More examples (see sections Model Selection and Evaluation, Inspection, Visualizations, and Dataset Transformations) at URL https://scikit-learn.org/stable/user_guide.html | | 1.1, 1.2, 1.3 | |
 | 2 - Neural Computing | 2.4, 2.5 <br><br> **Self-pace learning**: More examples (see sections Supervised and Unsupervised Learning) at URL https://scikit-learn.org/stable/user_guide.html | 2.1, 2.2, 2.3, 2.6 | 2.7 | |
 | 3 - Fuzzy Computing | 3.3, 3.4 <br><br> **Self-pace learning**: More example at URLs https://pythonhosted.org/scikit-fuzzy/auto_examples/index.html and https://github.com/seatgeek/thefuzz | | | 3.1, 3.2|
 | 4 - Evolutionary Computing | **Self-pace learning**: More examples, see PyGAD (https://pygad.readthedocs.io), pyeasyga (https://github.com/remiomosowon/pyeasyga), genetic (https://github.com/skoblov-lab/genetic) and pygalib (https://github.com/lfzark/pygalib) | | 4.1, 4.2 | |
 
 
-
+|| <!-- empty table header -->
+|:--:| <!-- table header/body separator with center formatting -->
+| I'm centered! |
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
