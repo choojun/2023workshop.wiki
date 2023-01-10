@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the way of adopting developed algorithm (open source) from Python library - **Tensorflow**, i.e. LC, in neural computing
 * to manipulate the LC network with Python programming in predicting wealth of a person, who earns more than $50K from their census information
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.5:-Long-Short-Term-Memory-(LSTM)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.5:-Long-Short-Term-Memory-(LSTM)-NN-%5BPython%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
@@ -121,6 +121,6 @@ def make_label_column_numeric(df, label_column, test):
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.3:-LDA-CART-KNN-SVM-RF-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.5:-Long-Short-Term-Memory-(LSTM)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.5:-Long-Short-Term-Memory-(LSTM)-NN-%5BPython%5D)
