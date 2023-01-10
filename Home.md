@@ -69,4 +69,4 @@ This workshop is ideal for professionals in various domains, ranging from engine
 
 
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/0.1:-Setup-Python-Tensorflow)
