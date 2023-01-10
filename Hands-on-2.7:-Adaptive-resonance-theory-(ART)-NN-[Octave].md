@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the concept of ART in neural computing
 * to manipulate the ART network with Octave programming
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.1:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.1:-Membership-function-%5BJava%5D)
 
 ### Requirement: Software and reading
 1. Octave  with its IDE, see setup details at the section [Setup Octave](https://github.com/choojun/2023workshop/wiki/0.3:-Setup-Octave)
@@ -160,6 +160,6 @@ print_wnew =
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop_ml)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.1:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.1:-Membership-function-%5BJava%5D)
