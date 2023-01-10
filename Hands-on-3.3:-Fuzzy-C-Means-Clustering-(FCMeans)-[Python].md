@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the way of adopting developed algorithm (open source) from Python library - **scikit-fuzzy**, i.e. FCMeans, in fuzzy computing
 * to manipulate the FCMeans with Python programming for predict cluster membership based on sample data
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.2:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.2:-Membership-function-%5BJava%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.4:-Defuzzification-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.4:-Defuzzification-%5BPython%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
@@ -173,6 +173,6 @@ plt.show()
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop_ml)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.2:-Membership-function-%5BJava%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.2:-Membership-function-%5BJava%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-3.4:-Defuzzification-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-3.4:-Defuzzification-%5BPython%5D)
