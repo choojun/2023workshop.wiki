@@ -5,9 +5,9 @@ Upon the hands-on completion, participant will be able
 * to understand on the way of adopting developed algorithms (open source) from R package - **caret**, i.e. Linear Discriminant Analysis (LDA), Classification and Regression Tree (CART), k-Nearest Neighbor (kNN), Support Vector Machine (SVM) and Random Forest (RF) networks, in neural computing
 * to manipulate the LDA, CART, kNN, SVM and RF networks with R programming
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.2:-Multi-Layer-Perceptron-(MLP)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.2:-Multi-Layer-Perceptron-(MLP)-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
 
 ### Requirement: Software and reading
 1. VS Code with extension REditorSupport, see setup details at the section [Setup R](https://github.com/choojun/2023workshop/wiki/0.2:-Setup_R)
@@ -291,6 +291,6 @@ Balanced Accuracy                1.0000                 0.9722                0.
 
 4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
 
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.2:-Multi-Layer-Perceptron-(MLP)-NN-%5BR%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.2:-Multi-Layer-Perceptron-(MLP)-NN-%5BR%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
-[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands_on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
+[![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
