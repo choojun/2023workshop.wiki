@@ -47,7 +47,7 @@ min(d), mean(d),max(d)
 1. Run the Octave code - differential_evolution_ea.m with Octave IDE.
 2. You will observe output generated upon code execution (couple of minutes needed).
 3. Examine the outputs of execution. (Couple of minutes for execution needed.)
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-4.1:-Genetic-Algorithm-(GA)-for-single-objective-%5BOctave%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
