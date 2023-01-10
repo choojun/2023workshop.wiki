@@ -10,7 +10,7 @@ Upon the hands-on completion, participant will be able
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/next.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.6:-Self-Organizing-Map-(SOM)-NN-%5BR%5D)
 
 ### Requirement: Software and reading
-1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup_Python_Tensorflow)
+1. VS Code with extension Microsoft Python, see setup details at the section [Setup Python Tensorflow](https://github.com/choojun/2023workshop/wiki/0.1:-Setup-Python-Tensorflow)
 2. Read through references as follows.
    * LSTM on Wikipedia at URL https://en.wikipedia.org/wiki/Long_short-term_memory
    * LSTM on YouTube clip at URL https://www.youtube.com/watch?v=eCvz-kB4yko
