@@ -178,7 +178,7 @@ print('Probability that machine will fail within 30 days: ',prob_failure(machine
 3. Examine the outputs of execution. (Please download the file [pdf](https://github.com/choojun/2023workshop/raw/master/nc_with_python_sample_output/predictive_maintenance_sensordata%20-%20Jupyter%20Notebook.pdf) to view it.)
 
 
-4. **Hint**: shared resources of this workshop are available at [here](https://github.com/choojun/2023workshop)
+4. **Hint**: the resources of the workshop are shared and available at [here](https://github.com/choojun/2023workshop)
 
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/previous.png)](https://github.com/choojun/2023workshop/wiki/Hands-on-2.4:-Linear-Classifier-(LC)-NN-%5BPython%5D)
 [![](https://github.com/choojun/2023workshop/raw/master/webimages/home.png)](https://github.com/choojun/2023workshop/wiki)
