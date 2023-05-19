@@ -1,7 +1,7 @@
 Welcome to the workshop of 
 # Machine Learning for Engineering Data Intelligence
 
-### Date: 26-27 January 2023
+### Date: 20-21 June 2023
 ### &emsp;![](https://github.com/choojun/2023workshop/raw/master/webimages/pointer.png)&nbsp; Venue: CREST, Sains@USM, Bukit Jambul, Penang, Malaysia 
 ![logo-crest](https://user-images.githubusercontent.com/6356054/180654656-1f939115-9ab8-4d69-acbe-696760dfa620.png) ![logo-sains](https://user-images.githubusercontent.com/6356054/180654503-0bff22b7-7179-4a1d-9d04-048626f13c93.jpg)
 
@@ -28,7 +28,7 @@ This workshop is ideal for professionals in various domains, ranging from engine
 
 ## Workshop Agenda
 
-### Day 1 - Thursday, 26 January 2023
+### Day 1 - Tuesday, 20 June 2023
 | From | - | To | Learning and Activities |
 |-------|---|-------|---|
 | 09:00 | - | 09:30 | **Machine Learning Concepts**  |
@@ -43,7 +43,7 @@ This workshop is ideal for professionals in various domains, ranging from engine
 | 16:45 | - | 17:00 | Highlights and Takeaways  |
 
 
-### Day 2 - Friday, 27 January 2023
+### Day 2 - Wednesday, 21 June 2023
 | From | - | To | Learning and Activities |
 |-------|---|-------|---|
 | 09:00 | - | 09:30 | **Intelligent Decision Analytics Concepts**  |
