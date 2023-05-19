@@ -22,9 +22,9 @@ This workshop is ideal for professionals in various domains, ranging from engine
 
 ## Facilitators of Workshop
 1. Professor Lim Chee Peng - [Institute for Intelligent Systems Research and Innovation (IISRI)](https://www.deakin.edu.au/iisri), Deakin Australia
-2. Dr Ooi Woi Seng - [University of Wollongong (UOW) Malaysia KDU](https://www.uowmkdu.edu.my/)
-3. Ts. Dr Tiang Tow Leong - [Universiti Malaysia Perlis (UniMAP)](https://www.unimap.edu.my)
-4. Ts. Dr Tan Choo Jun - [Tunku Abdul Rahman University of Management and Technology (TARUMT)](https://www.tarc.edu.my/)
+2. Ir. Ts. Dr Tiang Tow Leong - [Universiti Malaysia Perlis (UniMAP)](https://www.unimap.edu.my)
+3. Ts. Dr Tan Choo Jun - [Tunku Abdul Rahman University of Management and Technology (TARUMT)](https://www.tarc.edu.my/)
+3. Dr Ooi Woi Seng - [University of Wollongong (UOW) Malaysia KDU](https://www.uowmkdu.edu.my/)
 
 ## Workshop Agenda
 
